@@ -235,8 +235,9 @@ export const defaultsForOptions = {
   jsxFactory: "React.createElement",
   locale: "Platform specific.",
   module: [
-    "`CommonJS` if [`target`](#target) is `ES5`;",
-    "`ES6`/`ES2015` otherwise.",
+    "`ESNext` if [`target`](#target) is `ESNext`;",
+    "`ES2022` if [`target`](#target) is `ES2022` or higher;",
+    "`ES2015` otherwise.",
   ],
   moduleResolution: [
     "`Node10` if [`module`](#module) is `CommonJS`;",
@@ -269,7 +270,7 @@ export const defaultsForOptions = {
   target: [
     "`es2023` if [`module`](#module) is `node20`;",
     "`esnext` if [`module`](#module) is `nodenext`;",
-    "`ES5` otherwise.",
+    "`es2025` otherwise.",
   ],
   useDefineForClassFields: [
     "`true` if [`target`](#target) is `ES2022` or higher, including `ESNext`;",

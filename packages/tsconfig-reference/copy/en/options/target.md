@@ -9,8 +9,8 @@ You might choose to set a lower target if your code is deployed to older environ
 The `target` setting changes which JS features are downleveled and which are left intact.
 For example, an arrow function `() => this` will be turned into an equivalent `function` expression if `target` is ES5 or lower.
 
-Changing `target` also changes the default value of [`lib`](#lib).
-You may "mix and match" `target` and `lib` settings as desired, but you could just set `target` for convenience.
+Changing `target` also changes the default value of [`lib`](#lib) and [`module`](#module).
+You may "mix and match" `target`, `lib`, and `module` settings as desired, but you could just set `target` for convenience.
 
 For developer platforms like Node there are baselines for the `target`, depending on the type of platform and its version. You can find a set of community organized TSConfigs at [tsconfig/bases](https://github.com/tsconfig/bases#centralized-recommendations-for-tsconfig-bases), which has configurations for common platforms and their versions.
 
